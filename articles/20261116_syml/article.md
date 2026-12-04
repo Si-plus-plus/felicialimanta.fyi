@@ -382,3 +382,19 @@ It was hard to let this go, really. I had mourned for a week and clicking the an
 I wish I could have gone but stuff happened. I pulled some tarot cards (yes, I had tarot guide me sometimes), and I got wands and major arcana cards. I wanted to go, I thought I could go. I don't know when I'll get another opportunity. But I hope there will be one. Before my Schengen visa expires. Hopefully.
 
 Wait for me, SYML.
+
+## 4 December Update
+
+Spotify wrapped is here. And expectedly:
+
+![spotify recap 2026](spotify-recap.png#50)
+
+SYML still on my top spot streak. Top 0.005% fan I am.
+
+And this is the first time I tried Youtube Music recap. And they have a chatbot to customize the shareable stats for posts! 
+
+Since Spotify doesn't provide data to see who's my top artist over the years unless I request a full data download, which will take 30 days, I asked the Youtube Music chatbot for the stats on my Youtube Music instead. Expectedly:
+
+![youtube recap 2019-2026](youtube-recap.jpg#50)
+
+Yea. It kinda hurts to see the Spotify Wrapped and Youtube Recap happening and reminding me of SYML as my top artist at the same time I had to let go of my long-awaited SYML show with the Metropole Orkest. Oh well, it is what it is. _Equanimity with Impermanence_.
