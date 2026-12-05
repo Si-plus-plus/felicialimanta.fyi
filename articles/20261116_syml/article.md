@@ -15,7 +15,7 @@ Music has always been around me. But for the longest time, I never really paid a
 
 All this time, I only listened to music based on the most popular ones. I don't really have any taste. When I hear something, I might think it's good, but I won't be able to answer why it's good. Is it the melody? Is it the chorus? Is it the lyrics? Is that it?
 
-## A Wildfire
+## <span id="wildfire"></span> A Wildfire
 
 Until, in 2019, on my lowest low (at that time), I was desperate. Stuff happened. Stuff went wrong. I didn't know where to start -- or when to pause. Too many things crossing my mind. Too many things occupying my head.
 
@@ -385,16 +385,32 @@ Wait for me, SYML.
 
 ## 4 December Update
 
-Spotify wrapped is here. And expectedly:
+Spotify Wrapped is here. And expectedly:
 
-![spotify recap 2026](spotify-recap.png#50)
+![Spotify Wrapped 2026](spotify-recap.png#50)
 
-SYML still on my top spot streak. Top 0.005% fan I am.
+SYML is still my top artist, on a streak. A top 0.005% fan I am.
 
-And this is the first time I tried Youtube Music recap. And they have a chatbot to customize the shareable stats for posts! 
+And this is the first time I have tried YouTube Music recap. And they have a chatbot to customize the shareable stats for posts!
 
-Since Spotify doesn't provide data to see who's my top artist over the years unless I request a full data download, which will take 30 days, I asked the Youtube Music chatbot for the stats on my Youtube Music instead. Expectedly:
+Since Spotify doesn't provide data to see who's my top artist over the years unless I request a full data download, which will take 30 days, I asked the YouTube Music chatbot for the stats on my YouTube Music instead. Expectedly:
 
-![youtube recap 2019-2026](youtube-recap.jpg#50)
+![YouTube Recap 2019-2026](youtube-recap.jpg#50)
 
-Yea. It kinda hurts to see the Spotify Wrapped and Youtube Recap happening and reminding me of SYML as my top artist at the same time I had to let go of my long-awaited SYML show with the Metropole Orkest. Oh well, it is what it is. _Equanimity with Impermanence_.
+Yea. It kinda hurts to see the Spotify Wrapped and YouTube Recap happening and reminding me of SYML as my top artist at the same time I had to let go of my long-awaited SYML show with the Metropole Orkest. Oh well, it is what it is. _Equanimity with Impermanence_.
+
+## 5 December Update
+
+Wow, right after my post on my Spotify Wrapped and YouTube Recap, SYML somehow picked today as the day to publicize his tour next year in Europe. Titled "All Request," it will be a solo tour where people can request songs for the setlist that Brian will bring to the stage. _Intimate_.
+
+![All Request Tour Poster](all-request.png#50)
+
+It would be nice if I could request Brian to sing ["Wildfire"](#wildfire). But hey, even a ticket bought less than five months before the concert had to be annulled. And another ticket that I bought during the first ticket sale also had to be,.. skipped (Novo Amor, in 2024). Even the Groningen concert plan got annulled like one month before the show.
+
+At this point, I am a bit wary of myself securing tickets months beforehand. I... will just... wait until I can confidently secure the trip to the show with like... 97% confidence, _or more_. Then I will secure the leftover tickets,.. if any,... 💔
+
+There are too many black swans.
+
+> If this is meant for me, why does it hurt so much?
+
+As I write this update, ["Fear of the Water"](https://www.youtube.com/watch?v=-T4THwne8IE) has come into the queue.
