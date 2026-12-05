@@ -413,4 +413,13 @@ There are too many black swans.
 
 > If this is meant for me, why does it hurt so much?
 
-As I write this update, ["Fear of the Water"](https://www.youtube.com/watch?v=-T4THwne8IE) has come into the queue.
+As I write this update, ["Fear of the Water"](https://www.youtube.com/watch?v=-T4THwne8IE) happens to come on.
+
+### Update right after publishing
+
+> When a heart breaks down
+> Won't you stand your ground and start again?
+
+["Heartbreakdown"](https://www.youtube.com/watch?v=nQOelHj88aA) 🥺
+
+I know the song's theme is not about my current situation, but still. Take the lyrics out of context and it matches my cravings for... assurance.
