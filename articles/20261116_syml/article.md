@@ -2,6 +2,7 @@
 title: "An Ode to SYML: Thank you, Brian Fennell"
 description: "SYML, the consistent soundtrack of the chapters in my life."
 tags: ["music", "life"]
+last-update: "20261205"
 ---
 
 ![SYML Banner, image source: [SYML website](https://symlmusic.com/)](banner.png)

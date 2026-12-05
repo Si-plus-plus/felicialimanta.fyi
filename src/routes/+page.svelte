@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import { SITE_NAME, SITE_DESCRIPTION } from '#lib/constants.ts';
-	import { getReadArticles } from '#lib/readHistory.ts';
+	import { reconcileReadArticles } from '#lib/readHistory.ts';
 	import { READING_LENGTH_TAGS } from '#lib/readingLength.ts';
 	import { browser } from '$app/env';
 	import { onMount } from 'svelte';
@@ -11,7 +11,7 @@
 
 	let readSlugs = $state<string[]>([]);
 	onMount(() => {
-		readSlugs = getReadArticles();
+		readSlugs = reconcileReadArticles(data.articles);
 	});
 
 	let selectedTags = $derived(browser ? page.url.searchParams.getAll('tag').filter(Boolean) : []);
@@ -259,7 +259,12 @@
 									Pinned
 								</span>
 							{/if}
-							<span class="article-date">{article.date}</span>
+							<span class="article-date">
+								<span>{article.date}</span>
+								{#if article.lastUpdate}
+									<span class="article-updated">updated {article.lastUpdate}</span>
+								{/if}
+							</span>
 							<h2 class="article-title">
 								{#each getSegments(article.title, searchQuery) as segment}
 									{#if segment.isMatch}
@@ -369,12 +374,31 @@
 	}
 
 	.article-date {
-		display: block;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		column-gap: 0.55em;
+		row-gap: 2px;
 		font-size: 0.85rem;
-		opacity: 0.5;
 		margin-bottom: 8px;
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
+	}
+
+	.article-date > span:first-child {
+		opacity: 0.5;
+	}
+
+	.article-updated {
+		text-transform: none;
+		letter-spacing: 0.01em;
+		font-size: 0.85em;
+		opacity: 0.32;
+	}
+
+	.article-updated::before {
+		content: '·';
+		margin-right: 0.55em;
 	}
 
 	.article-title {

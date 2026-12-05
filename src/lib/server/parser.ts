@@ -59,6 +59,8 @@ export interface Article {
 	readingMinutes: number;
 	readingLength: ReadingLengthTag;
 	pinned: boolean;
+	/** Newest `last-update` from frontmatter, when it is after the publish date. */
+	lastUpdate: string | null;
 	previous: string[];
 	html: string;
 	searchText: string;
@@ -152,6 +154,58 @@ export function getParsedDirectories(): ArticleInfo[] {
 }
 
 /**
+ * Turns `YYYYMMDD` or `YYYY-MM-DD` into an ISO date.
+ * Rejects values that are not a real calendar day.
+ */
+function parseFrontmatterDate(raw: string, field: string): string {
+	const trimmed = raw.trim().replace(/^['"]|['"]$/g, '');
+	const match = trimmed.match(/^(\d{4})-?(\d{2})-?(\d{2})$/);
+	if (!match) {
+		throw new Error(`Invalid "${field}" date "${trimmed}". Expected YYYYMMDD or YYYY-MM-DD.`);
+	}
+
+	const [, year, month, day] = match;
+	const iso = `${year}-${month}-${day}`;
+	const parsed = new Date(`${iso}T00:00:00Z`);
+	if (Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== iso) {
+		throw new Error(`Invalid "${field}" date "${trimmed}".`);
+	}
+	return iso;
+}
+
+/**
+ * Reads `last-update` as one date or a list of dates.
+ * The newest date is kept, and only when it is after the publish date.
+ */
+function parseLastUpdate(yamlStr: string, published: string): string | null {
+	const arrayMatch = yamlStr.match(/^last-update:\s*\[(.*?)\]/m);
+	const singleMatch = yamlStr.match(/^last-update:\s*(\S.*?)\s*$/m);
+
+	let rawDates: string[] = [];
+	if (arrayMatch) {
+		rawDates = arrayMatch[1]
+			.split(',')
+			.map((part) => part.trim())
+			.filter(Boolean);
+	} else if (singleMatch) {
+		rawDates = [singleMatch[1]];
+	} else {
+		return null;
+	}
+
+	if (rawDates.length === 0) return null;
+
+	const dates = rawDates.map((raw) => parseFrontmatterDate(raw, 'last-update'));
+	const latest = dates.sort((a, b) => a.localeCompare(b)).at(-1)!;
+	if (latest < published) {
+		throw new Error(
+			`Invalid "last-update" date "${latest}". It is earlier than the publish date ${published}.`
+		);
+	}
+	return latest === published ? null : latest;
+}
+
+/**
  * Reads and parses an article.md file inside the given article directory.
  */
 export function parseArticleFile(dirName: string): Article {
@@ -201,6 +255,7 @@ export function parseArticleFile(dirName: string): Article {
 	const description = descMatch ? descMatch[1].trim() : '';
 	
 	const pinned = pinnedMatch ? pinnedMatch[1] === 'true' : false;
+	const lastUpdate = parseLastUpdate(yamlStr, info.date);
 
 	let tags: string[] = [];
 	if (tagsMatch && tagsMatch[1]) {
@@ -285,6 +340,7 @@ export function parseArticleFile(dirName: string): Article {
 		readingMinutes,
 		readingLength,
 		pinned,
+		lastUpdate,
 		previous,
 		html,
 		searchText

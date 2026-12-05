@@ -13,6 +13,7 @@ export const load: LayoutServerLoad = () => {
 			readingMinutes: art.readingMinutes,
 			readingLength: art.readingLength,
 			pinned: art.pinned,
+			lastUpdate: art.lastUpdate,
 			searchText: art.searchText
 		}))
 	};

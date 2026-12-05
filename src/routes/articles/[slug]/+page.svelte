@@ -8,7 +8,7 @@
 
 	onMount(() => {
 		if (data.article && data.article.slug) {
-			markAsRead(data.article.slug);
+			markAsRead(data.article.slug, data.article.lastUpdate);
 		}
 	});
 </script>
@@ -23,7 +23,12 @@
 
 	<article>
 		<header class="article-header">
-			<span class="article-date">{data.article.date}</span>
+			<span class="article-date">
+				<span>{data.article.date}</span>
+				{#if data.article.lastUpdate}
+					<span class="article-updated">updated {data.article.lastUpdate}</span>
+				{/if}
+			</span>
 			<h1>{data.article.title}</h1>
 			{#if data.article.description}
 				<p class="article-description">{data.article.description}</p>
@@ -117,12 +122,31 @@
 	}
 
 	.article-date {
-		display: block;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		column-gap: 0.55em;
+		row-gap: 2px;
 		font-size: 0.9rem;
-		opacity: 0.5;
 		margin-bottom: 12px;
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
+	}
+
+	.article-date > span:first-child {
+		opacity: 0.5;
+	}
+
+	.article-updated {
+		text-transform: none;
+		letter-spacing: 0.01em;
+		font-size: 0.85em;
+		opacity: 0.32;
+	}
+
+	.article-updated::before {
+		content: '·';
+		margin-right: 0.55em;
 	}
 
 	.article-header h1 {
