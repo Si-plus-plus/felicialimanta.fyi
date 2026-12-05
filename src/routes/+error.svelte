@@ -55,14 +55,21 @@
 		text-decoration: none;
 		font-size: 0.95rem;
 		font-weight: 500;
-		color: var(--bg-primary);
-		background-color: var(--text-primary);
+		color: var(--accent);
+		background-color: transparent;
+		border: 1px solid var(--accent);
 		padding: 0.75rem 1.5rem;
 		border-radius: 4px;
-		transition: background-color var(--transition-speed) ease, transform 0.1s ease;
+		transition:
+			background-color var(--transition-speed) ease,
+			border-color var(--transition-speed) ease,
+			color var(--transition-speed) ease;
 	}
 
-	.back-link:hover {
+	.back-link:hover,
+	.back-link:focus-visible {
 		background-color: var(--accent);
+		border-color: var(--accent);
+		color: #ffffff;
 	}
 </style>
