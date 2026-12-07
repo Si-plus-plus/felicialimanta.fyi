@@ -2,7 +2,7 @@
 title: "An Ode to SYML: Thank you, Brian Fennell"
 description: "SYML, the consistent soundtrack of the chapters in my life."
 tags: ["music", "life"]
-last-update: "20261205"
+last-update: "20261208"
 ---
 
 ![SYML Banner, image source: [SYML website](https://symlmusic.com/)](banner.png)
@@ -426,3 +426,103 @@ As I write this update, ["Fear of the Water"](https://www.youtube.com/watch?v=-T
 I know the song's theme is not about my current situation, but still. Take the lyrics out of context and it matches my cravings for... assurance.
 
 Damn algorithm.
+
+## 8 December Update
+
+![30 minutes before the show](19:30.png)
+
+It's 01:30 AM. And I am at home. Sitting on my office chair that I bought several years ago. Working and doing stuff with SYML playing on repeat on my Spotify.
+
+I may be working to avoid thinking, imagining things so vividly as if I were there in Groningen.
+
+_I should be inside the hall now._
+
+_I should've been there, in the seat in the first row of the mezzanine. The seat that I barely managed to get._
+
+Sitting alone got me thinking, what if I had tried harder so that the _stuff_ that had prevented me from going couldn't actually stop me from going?
+
+What if I had forced myself to go? What if? What if? A lot of what ifs.
+
+What if.
+
+That's the big question.
+I did a lot of things during that planned trip duration. Well, the things that I had planned to cancel or do earlier. And I also attended a graduation ceremony. The things that I couldn't have done if I had gone on the trip.
+
+But, what if?
+
+Lately, I have been staying up late at night. Even 	Even though I usually go to sleep before 12, now I sleep at 4 AM. Am I unconsciously coping with the fact that I can't go by... changing my circadian rhythm? I live in a place with a UTC+7 timezone, and Groningen is UTC+1. A 6-hour difference. I'm basically preparing to see a concert I won't be seeing.
+
+But what if? 
+What if I could magically teleport there?
+
+![5 minutes before the show](19:55.png)
+
+It's 5 minutes before the show. And I'm watching the clock for a show that I can't watch.
+Even though I should be sleeping.
+
+Why am I doing this?
+But what if, what if I'm there?
+
+The show is about to start, on the other side of the world.
+
+What if I'm there?
+
+> Ooh, don't wanna cry, but I break that way
+
+["Where's my Love"](https://www.youtube.com/watch?v=NvwnIZX-1cs) 🥺
+
+I thought I had coped.
+Apparently, I think I haven't.
+
+Oh gosh, why is this so hard to take in?
+The fact that I'm not there.
+The fact that I can't teleport there.
+The fact that my decisions led me to stay at home now.
+
+I can't stop imagining myself being there.
+After vigorously comparing the concert halls for all of SYML's Netherlands halls before finally choosing Groningen. After seeing the concert halls and imagining the experience before finally choosing the mezzanine seat.
+
+What if I'm there?
+What if?
+
+![5 seconds before the show](19:59:55.png)
+
+What if I had made a different decision all this time?
+What if?
+
+The show is starting.
+
+![The show starts](20:00.png)
+
+And I hope the seat that I had annulled got a new owner, someone who finally got their chance to see SYML live in place of me, who couldn't go.
+
+Let's end the day.
+
+![Soundcheck, posted on Youtube Shorts at 20:03 UTC+1](soundcheck.png#50)
+
+NO I CAN'T
+
+WHY WOULD YOU POST THIS NOW. THE TIMING IS SERIOUSLY IMPECCABLE!!!! I'm not complaining you post this. BUT the timing!
+
+Listening from my 3 years old phone speakers, from youtube shorts. Why. Is. The. Music. The piano. The strings. The violins. The instruments. The everything. Is. So. Expressive!
+
+Like, I'm listening the soundcheck from my phone. I'm not watching the show live.
+
+WHAT IF I'M WATCHING IT LIVE????
+WHAT IF??
+
+The majestic Metropole Orkest lifting up Brian's art. Even my phone speakers can deliver the emotions. Solo shows are good, but listening the masterpiece elevated by the full-blown orchestra, it would be an ethereal experience.
+
+WHAT IF I'M THERE?
+
+> If this was meant for me, why does it hurt so much?
+
+["Ancient Call"](https://www.youtube.com/watch?v=egyJ-SEgiwU) 🥺
+
+But yea, if I think of the people who commented on SYML's music, the people who had their life changed because of his music, I would gladly give my seat to them. We are fellow fans, fellow listeners of SYML, fellow supporters of SYML, and fellow people whose lives were changed by SYML.
+
+The last time I checked, the seats are almost filled up. I hope, the certain someone who got my seat, is another fellow that sees SYML just like how I see SYML. 
+
+Even though I'm among SYML's top 0.005% of listeners, Spotify ranked me 2,042nd globally. There are still 2,041 people ahead of me. I hope the seat I gave up went to one of those fellow listeners.
+
+I hope my seat sends someone home with happiness and enlightenment.
