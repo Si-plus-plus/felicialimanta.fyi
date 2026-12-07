@@ -20,6 +20,7 @@ articleRenderer.image = function (token: Tokens.Image) {
 };
 
 const ARTICLES_DIR = path.resolve('articles');
+const PINNED_FILE = path.join(ARTICLES_DIR, 'pinned.json');
 
 /**
  * A quote line that carries text. A bare `>` still separates paragraphs.
@@ -249,12 +250,10 @@ export function parseArticleFile(dirName: string): Article {
 	const titleMatch = yamlStr.match(/^title:\s*"([^"]+)"/m) || yamlStr.match(/^title:\s*'([^']+)'/m) || yamlStr.match(/^title:\s*([^\r\n]+)/m);
 	const descMatch = yamlStr.match(/^description:\s*"([^"]+)"/m) || yamlStr.match(/^description:\s*'([^']+)'/m) || yamlStr.match(/^description:\s*([^\r\n]+)/m);
 	const tagsMatch = yamlStr.match(/^tags:\s*\[(.*?)\]/m);
-	const pinnedMatch = yamlStr.match(/^pinned:\s*(true|false)/m);
 
 	const title = titleMatch ? titleMatch[1].trim() : '';
 	const description = descMatch ? descMatch[1].trim() : '';
-	
-	const pinned = pinnedMatch ? pinnedMatch[1] === 'true' : false;
+
 	const lastUpdate = parseLastUpdate(yamlStr, info.date);
 
 	let tags: string[] = [];
@@ -339,12 +338,34 @@ export function parseArticleFile(dirName: string): Article {
 		tags,
 		readingMinutes,
 		readingLength,
-		pinned,
+		pinned: false,
 		lastUpdate,
 		previous,
 		html,
 		searchText
 	};
+}
+
+/**
+ * Reads the list of pinned article slugs from articles/pinned.json.
+ */
+function readPinnedSlugs(): string[] {
+	if (!fs.existsSync(PINNED_FILE)) {
+		return [];
+	}
+
+	let parsed: unknown;
+	try {
+		parsed = JSON.parse(fs.readFileSync(PINNED_FILE, 'utf-8'));
+	} catch (err: any) {
+		throw new Error(`[Article Validation Error] Invalid JSON in articles/pinned.json: ${err.message}`);
+	}
+
+	if (!Array.isArray(parsed) || parsed.some((item) => typeof item !== 'string' || !item.trim())) {
+		throw new Error('[Article Validation Error] articles/pinned.json must be a JSON array of article slug strings.');
+	}
+
+	return parsed.map((slug) => slug.trim());
 }
 
 /**
@@ -403,6 +424,20 @@ export function validateArticles(): Article[] {
 				);
 			}
 		}
+	}
+
+	// Validate and apply pinned status from articles/pinned.json
+	const pinnedSlugs = readPinnedSlugs();
+	for (const pinnedSlug of pinnedSlugs) {
+		if (!slugsMap.has(pinnedSlug)) {
+			throw new Error(
+				`[Article Validation Error] Pinned article slug "${pinnedSlug}" in articles/pinned.json was not found.`
+			);
+		}
+	}
+	const pinnedSet = new Set(pinnedSlugs);
+	for (const article of articles) {
+		article.pinned = pinnedSet.has(article.slug);
 	}
 
 	return articles;
