@@ -27,7 +27,7 @@
     "latitude": -6.2088,
     "longitude": 106.8456,
     "period": "2022-11",
-    "purpose": "ICPC Regional, as Coach"
+    "purpose": "ICPC Regional Asia Jakarta, as Coach"
   },
   {
     "id": "4",
@@ -47,7 +47,7 @@
     "latitude": -6.2088,
     "longitude": 106.8456,
     "period": "2023-12",
-    "purpose": "ICPC Regional, as Coach"
+    "purpose": "ICPC Regional Asia Jakarta, as Coach"
   },
   {
     "id": "6",
@@ -97,7 +97,7 @@
     "latitude": -6.2088,
     "longitude": 106.8456,
     "period": "2024-11",
-    "purpose": "ICPC Regional, as Committee"
+    "purpose": "ICPC Regional Asia Jakarta, as Committee"
   },
   {
     "id": "11",
@@ -121,6 +121,16 @@
   },
   {
     "id": "13",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "continent": "Asia",
+    "latitude": -6.2088,
+    "longitude": 106.8456,
+    "period": "2025-11",
+    "purpose": "ICPC Regional Asia Jakarta, as Committee"
+  },
+  {
+    "id": "14",
     "city": "Taoyuan",
     "country": "Taiwan",
     "continent": "Asia",
@@ -130,7 +140,7 @@
     "purpose": "ICPC APAC, as Technical Committee"
   },
   {
-    "id": "14",
+    "id": "15",
     "city": "Stockholm",
     "country": "Sweden",
     "continent": "Europe",
@@ -138,5 +148,15 @@
     "longitude": 18.0686,
     "period": "2026-08",
     "purpose": "ICPC EWPC, as Event Staff"
+  },
+  {
+    "id": "16",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "continent": "Asia",
+    "latitude": -6.2088,
+    "longitude": 106.8456,
+    "period": "2026-11",
+    "purpose": "ICPC Regional Asia Jakarta, as Committee"
   }
 ]
