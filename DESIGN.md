@@ -240,9 +240,10 @@ main {
    - Vertical stack: `<h1 class="site-title">` (`2rem`, `margin-bottom: 16px`) → `<p class="site-bio">` (`1rem`, `opacity: 0.8`, `margin-bottom: 32px`) → `<nav class="site-nav">` (`margin-top: 16px`).
    - Bottom separator: `padding-bottom: 40px; border-bottom: 1px solid var(--accent); margin-bottom: 24px;`.
 2. **Inner Header (`.site-header.inner-header`)** — Used on all other routes (`/about`, `/articles/[slug]`, `/globetrotter`, error):
-   - Single-row flex: `display: flex; align-items: baseline; justify-content: space-between;`.
-   - Left: `<h1 class="site-title">` (`1.25rem`, `margin: 0`). Right: `<nav class="site-nav">` (`gap: 32px`).
-   - Bottom separator: `padding-bottom: 24px; border-bottom: 2px solid var(--lines); margin-bottom: 40px;`.
+   - Container resets `padding-top: 0` via `.container:has(.inner-header)` so the header owns its own symmetric vertical padding.
+   - Responsive flex row: `display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px;`.
+   - Left: `<h1 class="site-title">` (`1.25rem`, `line-height: 1.3`, `margin: 0`, `white-space: nowrap`). Right: `<nav class="site-nav">` (`gap: 10px 24px`, `white-space: nowrap` links).
+   - Padding & separator: `padding: 24px 0; border-bottom: 2px solid var(--lines); margin-bottom: 40px;`.
 
 ### 4.3 Footer
 
@@ -315,16 +316,16 @@ Use a 4px / 8px vertical rhythm:
 
 ### 5.5 Filter Tag Pill (`.tag-button`)
 - Default: `padding: 5px 13px; border: 1px solid var(--lines); border-radius: 99px; background: transparent; color: var(--text-primary); opacity: 0.6; font-size: 0.82rem; line-height: 1.4; white-space: nowrap;`.
-- Hover (enabled): `border-color: var(--accent); color: var(--accent); opacity: 1;`.
-- Active: `background: var(--text-primary); color: var(--bg-primary); border-color: var(--text-primary); opacity: 1;`.
+- Hover / focus-visible (enabled, inactive; hover scoped to `@media (hover: hover)`): `border-color: var(--accent); color: var(--accent); opacity: 1;`.
+- Active: `background: var(--text-primary); color: var(--bg-primary); border-color: var(--text-primary); opacity: 1;` (hover under `@media (hover: hover)` dims only to `opacity: 0.85` without overriding color).
 - Unavailable (`.unavailable`): `opacity: 1; color: color-mix(in srgb, var(--text-primary) 28%, transparent); border-color: color-mix(in srgb, var(--lines) 55%, transparent); cursor: not-allowed; user-select: none;`, reveals CSS tooltip via `data-tooltip`.
 
 ### 5.6 Segmented Pill Control (`.length-control` + `.length-btn`)
 - Outer track: `display: inline-flex; align-items: center; border: 1px solid var(--lines); border-radius: 99px; padding: 3px; background: transparent;`.
 - Segment (`.length-btn`): `padding: 4px 12px; border-radius: 99px; font-size: 0.78rem; font-weight: 500; line-height: 1.4; opacity: 0.55; white-space: nowrap;`.
 - Divider (`.length-divider`): `width: 1px; height: 12px; background-color: var(--lines);`. Automatically hides (`opacity: 0`) when immediately before or after `.length-btn.active`.
-- Hover: `color: var(--accent); opacity: 1;`.
-- Active: `background: var(--text-primary); color: var(--bg-primary); opacity: 1;`.
+- Hover / focus-visible (enabled, inactive; hover scoped to `@media (hover: hover)`): `color: var(--accent); opacity: 1;`.
+- Active: `background: var(--text-primary); color: var(--bg-primary); opacity: 1;` (hover under `@media (hover: hover)` dims only to `opacity: 0.85` without overriding color).
 - Unavailable: `color: color-mix(in srgb, var(--text-primary) 25%, transparent); cursor: not-allowed;`, shows CSS tooltip via `data-tooltip`.
 
 ### 5.7 Subtle Text Action (`.reset-btn`)

@@ -626,7 +626,7 @@
 		transition: all var(--transition-speed) ease;
 	}
 
-	.length-btn:not(.unavailable):hover {
+	.length-btn:not(.unavailable):not(.active):focus-visible {
 		color: var(--accent);
 		opacity: 1;
 	}
@@ -682,7 +682,7 @@
 		transition: all var(--transition-speed) ease;
 	}
 
-	.tag-button:not(.unavailable):hover {
+	.tag-button:not(.unavailable):not(.active):focus-visible {
 		border-color: var(--accent);
 		color: var(--accent);
 		opacity: 1;
@@ -693,6 +693,24 @@
 		color: var(--bg-primary);
 		border-color: var(--text-primary);
 		opacity: 1;
+	}
+
+	@media (hover: hover) {
+		.length-btn:not(.unavailable):not(.active):hover {
+			color: var(--accent);
+			opacity: 1;
+		}
+
+		.tag-button:not(.unavailable):not(.active):hover {
+			border-color: var(--accent);
+			color: var(--accent);
+			opacity: 1;
+		}
+
+		.length-btn.active:hover,
+		.tag-button.active:hover {
+			opacity: 0.85;
+		}
 	}
 
 	.tag-button.unavailable {
